@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Home</title>
+</head>
+<body>
+    <h2>Welcome to the Secure Application!</h2>
+
+    <div>
+        <p>Logged in user: <strong>admin</strong></p>
+    </div>
+
+    <form action="/logout" method="post"><input type="hidden" name="_csrf" value="H2vbI70NDS-DVEv_Whwa4AlbpEv-kZm-C2aZla3CUlCM8jfqJwjqG4k8bx6uZX6ZPDEu1To-iSnGofyTPAWr887wZzS7xQOM"/>
+        <button type="submit">Log out</button>
+    </form>
+</body>
+</html>

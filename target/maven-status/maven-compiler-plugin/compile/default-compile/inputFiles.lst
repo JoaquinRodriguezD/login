@@ -1,0 +1,12 @@
+/app/src/main/java/com/example/demo/DemoApplication.java
+/app/src/main/java/com/example/demo/PasswordEncoderGenerator.java
+/app/src/main/java/com/example/demo/controller/AuthController.java
+/app/src/main/java/com/example/demo/entity/AppUser.java
+/app/src/main/java/com/example/demo/entity/LoginHistory.java
+/app/src/main/java/com/example/demo/entity/Role.java
+/app/src/main/java/com/example/demo/repository/AppUserRepository.java
+/app/src/main/java/com/example/demo/repository/LoginHistoryRepository.java
+/app/src/main/java/com/example/demo/security/CustomUserDetailsService.java
+/app/src/main/java/com/example/demo/security/JwtAuthenticationFilter.java
+/app/src/main/java/com/example/demo/security/JwtService.java
+/app/src/main/java/com/example/demo/security/SecurityConfig.java

@@ -1,0 +1,208 @@
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v4.0.5)
+
+2026-03-31T05:01:45.890Z  INFO 4755 --- [demo] [           main] com.example.demo.DemoApplication         : Starting DemoApplication v0.0.1-SNAPSHOT using Java 21.0.10 with PID 4755 (/app/target/demo-0.0.1-SNAPSHOT.jar started by jules in /app)
+2026-03-31T05:01:45.898Z  INFO 4755 --- [demo] [           main] com.example.demo.DemoApplication         : No active profile set, falling back to 1 default profile: "default"
+2026-03-31T05:01:47.054Z  INFO 4755 --- [demo] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-03-31T05:01:47.124Z  INFO 4755 --- [demo] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 59 ms. Found 2 JPA repository interfaces.
+2026-03-31T05:01:47.867Z  INFO 4755 --- [demo] [           main] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2026-03-31T05:01:47.887Z  INFO 4755 --- [demo] [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-03-31T05:01:47.887Z  INFO 4755 --- [demo] [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.20]
+2026-03-31T05:01:47.926Z  INFO 4755 --- [demo] [           main] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 1920 ms
+2026-03-31T05:01:48.541Z  INFO 4755 --- [demo] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-03-31T05:01:48.822Z  INFO 4755 --- [demo] [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:testdb user=SA
+2026-03-31T05:01:48.825Z  INFO 4755 --- [demo] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-03-31T05:01:48.891Z  INFO 4755 --- [demo] [           main] org.flywaydb.core.FlywayExecutor         : Database: jdbc:h2:mem:testdb (H2 2.4)
+2026-03-31T05:01:48.906Z  WARN 4755 --- [demo] [           main] o.f.c.internal.database.base.Database    : Using H2 2.4.240 which is newer than the version Flyway has been verified with. The latest verified version of H2 is 2.3.232.
+2026-03-31T05:01:48.947Z  INFO 4755 --- [demo] [           main] o.f.c.i.s.JdbcTableSchemaHistory         : Schema history table "public"."flyway_schema_history" does not exist yet
+2026-03-31T05:01:48.950Z  INFO 4755 --- [demo] [           main] o.f.core.internal.command.DbValidate     : Successfully validated 2 migrations (execution time 00:00.021s)
+2026-03-31T05:01:48.962Z  INFO 4755 --- [demo] [           main] org.flywaydb.core.Flyway                 : All configured schemas are empty; baseline operation skipped. A baseline or migration script with a lower version than the baseline version may execute if available. Check the Schemas parameter if this is not intended.
+2026-03-31T05:01:48.964Z  INFO 4755 --- [demo] [           main] o.f.c.i.s.JdbcTableSchemaHistory         : Creating Schema History table "public"."flyway_schema_history" ...
+2026-03-31T05:01:49.023Z  INFO 4755 --- [demo] [           main] o.f.core.internal.command.DbMigrate      : Current version of schema "public": << Empty Schema >>
+2026-03-31T05:01:49.035Z  INFO 4755 --- [demo] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "1 - init schema"
+2026-03-31T05:01:49.072Z  INFO 4755 --- [demo] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "2 - insert admin"
+2026-03-31T05:01:49.087Z  INFO 4755 --- [demo] [           main] o.f.core.internal.command.DbMigrate      : Successfully applied 2 migrations to schema "public", now at version v2 (execution time 00:00.027s)
+2026-03-31T05:01:49.205Z  INFO 4755 --- [demo] [           main] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-03-31T05:01:49.270Z  INFO 4755 --- [demo] [           main] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.2.7.Final
+2026-03-31T05:01:49.916Z  INFO 4755 --- [demo] [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-03-31T05:01:49.976Z  WARN 4755 --- [demo] [           main] org.hibernate.orm.core                   : HHH000511: The 2.4.240 version for [org.hibernate.dialect.PostgreSQLDialect] is no longer supported, hence certain features may not work properly.The minimum supported version is 13.0.0. Check the community dialects project for available legacy versions.
+2026-03-31T05:01:49.980Z  WARN 4755 --- [demo] [           main] org.hibernate.orm.deprecation            : HHH90000025: PostgreSQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-03-31T05:01:50.004Z  INFO 4755 --- [demo] [           main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:h2:mem:testdb]
+	Database driver: H2 JDBC Driver
+	Database dialect: PostgreSQLDialect
+	Database version: 2.4.240
+	Default catalog/schema: testdb/public
+	Autocommit mode: undefined/unknown
+	Isolation level: READ_COMMITTED [default READ_COMMITTED]
+	JDBC fetch size: 100
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-03-31T05:01:51.242Z  INFO 4755 --- [demo] [           main] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-03-31T05:01:51.253Z  INFO 4755 --- [demo] [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-03-31T05:01:51.337Z  INFO 4755 --- [demo] [           main] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-03-31T05:01:51.668Z  INFO 4755 --- [demo] [           main] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with UserDetailsService bean with name customUserDetailsService
+2026-03-31T05:01:51.747Z  WARN 4755 --- [demo] [           main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-03-31T05:01:52.498Z  INFO 4755 --- [demo] [           main] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
+2026-03-31T05:01:52.516Z  INFO 4755 --- [demo] [           main] com.example.demo.DemoApplication         : Started DemoApplication in 7.175 seconds (process running for 7.937)
+2026-03-31T05:01:59.652Z  INFO 4755 --- [demo] [nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-03-31T05:01:59.652Z  INFO 4755 --- [demo] [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-03-31T05:01:59.654Z  INFO 4755 --- [demo] [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 2 ms
+Hibernate: 
+    select
+        au1_0.id,
+        au1_0.created_at,
+        au1_0.enabled,
+        au1_0.password_hash,
+        au1_0.username 
+    from
+        app_users au1_0 
+    where
+        au1_0.username=?
+Hibernate: 
+    select
+        r1_0.user_id,
+        r1_1.id,
+        r1_1.name 
+    from
+        user_roles r1_0 
+    join
+        roles r1_1 
+            on r1_1.id=r1_0.role_id 
+    where
+        r1_0.user_id=?
+Hibernate: 
+    select
+        au1_0.id,
+        au1_0.created_at,
+        au1_0.enabled,
+        au1_0.password_hash,
+        au1_0.username 
+    from
+        app_users au1_0 
+    where
+        au1_0.username=?
+Hibernate: 
+    select
+        au1_0.id,
+        au1_0.created_at,
+        au1_0.enabled,
+        au1_0.password_hash,
+        au1_0.username 
+    from
+        app_users au1_0 
+    where
+        au1_0.username=?
+Hibernate: 
+    insert 
+    into
+        login_history
+        (ip_address, success, user_id) 
+    values
+        (?, ?, ?)
+Hibernate: 
+    select
+        au1_0.id,
+        au1_0.created_at,
+        au1_0.enabled,
+        au1_0.password_hash,
+        au1_0.username 
+    from
+        app_users au1_0 
+    where
+        au1_0.username=?
+Hibernate: 
+    select
+        r1_0.user_id,
+        r1_1.id,
+        r1_1.name 
+    from
+        user_roles r1_0 
+    join
+        roles r1_1 
+            on r1_1.id=r1_0.role_id 
+    where
+        r1_0.user_id=?
+Hibernate: 
+    select
+        au1_0.id,
+        au1_0.created_at,
+        au1_0.enabled,
+        au1_0.password_hash,
+        au1_0.username 
+    from
+        app_users au1_0 
+    where
+        au1_0.username=?
+Hibernate: 
+    select
+        r1_0.user_id,
+        r1_1.id,
+        r1_1.name 
+    from
+        user_roles r1_0 
+    join
+        roles r1_1 
+            on r1_1.id=r1_0.role_id 
+    where
+        r1_0.user_id=?
+Hibernate: 
+    select
+        au1_0.id,
+        au1_0.created_at,
+        au1_0.enabled,
+        au1_0.password_hash,
+        au1_0.username 
+    from
+        app_users au1_0 
+    where
+        au1_0.username=?
+Hibernate: 
+    select
+        au1_0.id,
+        au1_0.created_at,
+        au1_0.enabled,
+        au1_0.password_hash,
+        au1_0.username 
+    from
+        app_users au1_0 
+    where
+        au1_0.username=?
+Hibernate: 
+    insert 
+    into
+        login_history
+        (ip_address, success, user_id) 
+    values
+        (?, ?, ?)
+Hibernate: 
+    select
+        au1_0.id,
+        au1_0.created_at,
+        au1_0.enabled,
+        au1_0.password_hash,
+        au1_0.username 
+    from
+        app_users au1_0 
+    where
+        au1_0.username=?
+Hibernate: 
+    select
+        r1_0.user_id,
+        r1_1.id,
+        r1_1.name 
+    from
+        user_roles r1_0 
+    join
+        roles r1_1 
+            on r1_1.id=r1_0.role_id 
+    where
+        r1_0.user_id=?
